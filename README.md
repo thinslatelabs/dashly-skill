@@ -1,5 +1,7 @@
 # Dashly for AI assistants
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thinslatelabs-dashly-skill-0efe8c8d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-thinslatelabs-dashly-skill-0efe8c8d)
+
 **[Dashly](https://dashly.si)**: track everything. Give structure to your AI conversations.
 
 Your AI already knows everything about you. Why outsource your tracking to another app? Dashly replaces your calorie
